@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f8">
+  <meta name="description" content="A little birthday world made with love for Riany.">
+  <title>Riany's birthday ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero" id="home">
+    <div class="hero-sticker sticker-flower" aria-hidden="true">✿</div>
+    <div class="hero-sticker sticker-heart" aria-hidden="true">♡</div>
+    <p class="eyebrow">BIRTHDAY SURPRISE</p>
+    <h1>Happy birthday,<br><span>Riany!</span></h1>
+    <p class="hero-copy">I made a tiny world for my favorite girl.<br>Take your time, there's a little something in every corner.</p>
+    <a class="primary-btn" href="#play">Let's explore <span>↓</span></a>
+    <div class="hero-foot">made with love by your Razael ♡</div>
+  </header>
+
+  <main>
+    <!-- CHAPTER 02: memory match -->
+    <section class="chapter play-section" id="play">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER 02 · A LITTLE CHALLENGE</p>
+        <h2>Can you find <span>our memories?</span></h2>
+        <p>Aku nyembunyiin beberapa foto kita. Buka dua kartu, cari pasangan foto yang sama dan selesaikan semuanya ya, sayang!</p>
+      </div>
+      <article class="game-card match-game">
+        <div class="game-topline"><span class="game-number">JUST ONE GAME</span><span class="tiny-tag">memory match</span></div>
+        <h3>Find our matching moments ♡</h3>
+        <p class="game-instruction">Ada 5 pasangan foto kita yang harus kamu temukan. Inget letak fotonya baik-baik, ya!</p>
+        <div class="match-status"><span>Pairs found: <b id="pairsFound">0</b>/5</span><span>Moves: <b id="moves">0</b></span></div>
+        <div class="memory-board" id="memoryBoard" aria-label="Permainan mencocokkan foto kita"></div>
+        <button class="soft-btn" id="restartMatch" type="button">Main lagi ↻</button>
+        <p class="game-feedback" id="matchFeedback" aria-live="polite">Good luck, sayanggg! ♡</p>
+        <div class="win-message" id="winMessage" hidden>
+          <p>pinter banget sayaanggg, karna kamu udah berhasil nyelesain gamenya. sekarang kamu berhak mendapatkan pelukan dan ciumanku xixi</p>
+          <span>— Razael ♡</span>
+        </div>
+      </article>
+      <div class="chapter-next"><span>Next up</span><a href="#memories">Our memories ↓</a></div>
+    </section>
+
+    <!-- CHAPTER 03: photos -->
+    <section class="chapter memories-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER 03 · OUR LITTLE ARCHIVE</p>
+        <h2>Little moments,<br><span>big feelings.</span></h2>
+        <p>Aku simpen beberapa potongan cerita kita di sini. Mungkin keliatannya sederhana, tapi semuanya punya tempat sendiri di hati aku.</p>
+      </div>
+      <div class="memory-list">
+        
+        <article class="memory-card">
+          <figure><img src="assets/photos/memory-01.jpg" alt="Riany sedang menyusun mini blocks" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">05 April 2026</span><h3>Blok M 2 AM</h3><p>Pertemuan ketiga kita. Lucu kalau diinget lagi, gimana kita ketemu 2 bocil anomali di Family mart jam 2 pagi dan mereka ngerusuh di sana wkwk. Lalu setelahnya kita pulang ke apart, dan sebelum itu kita beli bunga mawar dari ibu-ibu di pinggir jalan dan yang bikin aku tambah senang sama kamu adalah, karna bunga itu kamu jaga selama beberapa waktu.</p></div>
+        </article>
+        <article class="memory-card reverse">
+          <figure><img src="assets/photos/memory-02.jpg" alt="Pinik date" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">14 Juni 2026</span><h3>Picnic Date</h3><p>Piknik date pertama kita. Mac & Cheese aku enak loh byy sebenernya, tapi karna udah dingin jadi engga enak hmm. Lucu banget kalau diinget-inget lagi, tapi aku masih jaim banget saat itu hehe </p></div>
+        </article>
+        <article class="memory-card">
+          <figure><img src="assets/photos/memory-03.jpg" alt="Razael mencium pipi Riany" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">30 Juli 2026</span><h3>A little cheek kiss</h3><p>Aku mau berterima kasih banget sama kamu sayangg. Karena untuk pertama kalinya dalam hidupku ada orang yang merayakan hari ulang tahunku sebegitu excited dan membekasnya di hati aku. Sekarang gantian aku yang merayakan hari ulang tahunmu ya byy, walaupun mungkin keliatannya ga semeriah kamu tapi aku betul-betul mengusahakan yang terbaik buat kamu. Sekali lagi, terima kasih banyak yaa sayaanggg. ILYSM ♡</p></div>
+        </article>
+        <article class="memory-card reverse">
+          <figure><img src="assets/photos/memory-04.jpg" alt="Mirror selfie bareng" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">24 Agustus 2026</span><h3>Mirror selfie</h3><p>Aku suka rambut curly kamu di sini. Lucu bangett, ini salah satu foto favoritku untuk kita berdua hehe </p></div>
+        </article>
+        <article class="memory-card">
+          <figure><img src="assets/photos/memory-05.jpg" alt="Rumah Sakit" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">15 September 2026</span><h3>Rumah Sakit</h3><p>Aku suka momen candid kaya gini. Ada banyak hal kecil tentang kamu yang mungkin ngga selalu kamu sadari, tapi aku selalu memperhatikannya. Maacii banyaakk ya sayaanggg, kamu yang ngepush aku dan support aku untuk segera berobat. Kalau bukan karna kamu mungkin aku belum sembuh dari ini. Kamu selalu ada buat aku, I love you so much babe! </p></div>
+        </article>
+        <article class="memory-card reverse">
+          <figure><img src="assets/photos/memory-06.jpg" alt="Photobooth bareng" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">07 November 2026</span><h3>Photobooth</h3><p>Ekspresi aku masih belum begitu natural yaa, kaku banget hwaaa padahal ini lucuu kalau aku lebih ekspresif. Harusnya ada 1 foto yang mana di sana posenya aku nyium kamu.</p></div>
+        </article>
+        <article class="memory-card">
+          <figure><img src="assets/photos/memory-07.jpg" alt="Foto random di kaca lift " loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">07 November 2026</span><h3>Lucuu banget outfit kitaa</h3><p>Foto random sehabis photobooth karena outfit yang lucuu, aku keliatan cool dan kamu keliatan imut banget di sini sayangg. Salah satu foto favoritku juga.</p></div>
+        </article>
+        <article class="memory-card reverse">
+          <figure><img src="assets/photos/memory-08.jpg" alt="Just you darling" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">07 November 2026</span><h3>Riany's little world</h3><p>Pink, boneka lucu dan kamu. Rasanya foto ini punya banyak hal yang menggambarkan sisi manis kamu banget byy.</p></div>
+        </article>
+        <article class="memory-card">
+          <figure><img src="assets/photos/memory-09.jpg" alt="Razael duduk di dalam kereta MRT" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">07 November 2026</span><h3>MRT jam 12 malam</h3><p>Lucu banget kita bisa punya foto-foto kaya gini di fasilitas publik, yang mana sulit buat dapet momen ini kecuali tengah malam saat mau tutup ahaha.</p></div>
+        </article>
+        <article class="memory-card reverse">
+          <figure><img src="assets/photos/memory-10.jpg" alt="Riany duduk di dalam kereta MRT" loading="lazy"></figure>
+          <div class="memory-copy"><span class="memory-label">07 November 2026</span><h3>MRT jam 12 malam</h3><p>Semoga masih banyak perjalanan yang bisa kita tempuh bareng-bareng ya sayaangggg. Jangan bosen-bosen samaku xixi, aku mau kamu coba Transjakarta samaku byy.</p></div>
+        </article>
+      </div>
+      <div class="chapter-next"><span>Next up</span><a href="#reasons">A few reasons why ↓</a></div>
+    </section>
+
+    
+    <section class="chapter reasons-section" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER 04 · A FEW LITTLE REASONS</p>
+        <h2>Why I love <span>being yours.</span></h2>
+        <p>Ada banyak hal yang aku suka dari kamu. Ini beberapa yang mungkin paling sering bikin aku jatuh hati lagi.</p>
+      </div>
+      <p class="tap-hint">Pilih kartu-kartunya, Sayang. Ada pesan kecil di balik masing-masing kartu itu ♡</p>
+      <div class="reason-grid">
+        <button class="reason-card" type="button" aria-expanded="false">
+          <span class="reason-icon">♡</span><span class="reason-front">Your kind heart</span>
+          <span class="reason-back">Aku seringkali liat bagaimana kamu peduli sama orang lain, bahkan sama orang yang baru kamu temui. Kamu punya empati yang tulus, dan itu salah satu hal yang paling aku kagumi.</span>
+          <span class="reason-open">tap to flip ↻</span>
+        </button>
+        <button class="reason-card" type="button" aria-expanded="false">
+          <span class="reason-icon">✿</span><span class="reason-front">The way you care</span>
+          <span class="reason-back">Hal-hal sederhana yang kamu lakukan sering terasa besar buat aku. Cara kamu memperhatikan, menyiapkan sesuatu, atau memastikan orang di dekatmu baik-baik aja.</span>
+          <span class="reason-open">tap to flip ↻</span>
+        </button>
+        <button class="reason-card" type="button" aria-expanded="false">
+          <span class="reason-icon">☁</span><span class="reason-front">Your perspective</span>
+          <span class="reason-back">Kamu sering kasih aku sudut pandang yang sebelumnya ngga terpikir. Dari kamu, aku belajar melihat sesuatu dengan lebih luas dan jadi lebih peka.</span>
+          <span class="reason-open">tap to flip ↻</span>
+        </button>
+        <button class="reason-card" type="button" aria-expanded="false">
+          <span class="reason-icon">୨୧</span><span class="reason-front">Your gentle strength</span>
+          <span class="reason-back">Aku menyukai caramu menghadapi hal-hal yang ngga mudah. Kamu bisa menyampaikan perasaan tanpa harus menyakiti, dan itu membuat aku ingin terus belajar jadi pasangan yang lebih baik lagi buat kamu.</span>
+          <span class="reason-open">tap to flip ↻</span>
+        </button>
+        <button class="reason-card" type="button" aria-expanded="false">
+          <span class="reason-icon">🎀</span><span class="reason-front">Your little joys</span>
+          <span class="reason-back">Aku suka melihat kamu antusias sama hal-hal lucu, warna pink, bunga, dan detail kecil yang bikin kamu bahagia. Aku suka mengenal dunia kecil yang kamu punya.</span>
+          <span class="reason-open">tap to flip ↻</span>
+        </button>
+        <button class="reason-card" type="button" aria-expanded="false">
+          <span class="reason-icon">☀</span><span class="reason-front">The way you make days special</span>
+          <span class="reason-back">Makan sederhana, jalan tanpa tujuan, pulang malam, atau cuma duduk bareng. Sama kamu, hal biasa bisa berubah jadi kenangan yang ingin aku simpan selamanya.</span>
+          <span class="reason-open">tap to flip ↻</span>
+        </button>
+      </div>
+      <p class="reasons-footnote">And honestly, this is still only a little part of it.</p>
+      <div class="chapter-next"><span>One last thing</span><a href="#letter">A letter for you ↓</a></div>
+    </section>
+
+    
+    <section class="chapter letter-section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER 05 · OPEN WHEN YOU'RE READY</p>
+        <h2>One last thing,<br><span>My baby.</span></h2>
+        <p>Ada sesuatu yang mau aku sampaikan ke kamu. Tolong buka surat kecil ini ya sayang.</p>
+      </div>
+      <div class="envelope-stage">
+        <button class="envelope" id="openLetter" type="button" aria-expanded="false" aria-controls="birthdayLetter">
+          <span class="envelope-back"></span>
+          <span class="letter-peek"><span>for my favorite girl</span><b>A little letter ♡</b></span>
+          <span class="envelope-front"></span><span class="envelope-flap"></span>
+          <span class="envelope-seal">♡</span><span class="envelope-label">PRESS TO OPEN</span>
+        </button>
+      </div>
+      <article class="letter-paper" id="birthdayLetter" aria-hidden="true">
+        <div class="paper-inner">
+          <p class="eyebrow">TO MY LOVELY RIANY</p>
+          <h3>Happy birthday, sayaanggg. 🤍</h3>
+          <p>Aku harap di umur kamu yang baru ini, lebih banyak hal baik yang datang. Semoga hari-hari kamu terasa lebih ringan, kerjaan ngga selalu bikin capek, dan kamu punya banyak alasan buat senyum. Jangan lupa istirahat, makan yang cukup, dan jangan terlalu keras sama diri sendiri ya, byy.</p>
+          <p>Aku senang bisa kenal kamu dan punya banyak cerita sama kamu. Dari jalan-jalan nggak jelas, makan bareng, pulang malam, sampai obrolan kecil yang mungkin kelihatannya biasa aja. Buat aku, hal-hal itu jadi kenangan yang berharga karena aku jalaninnya sama kamu.</p>
+          <p>Aku suka hati kamu yang penuh perhatian, cara kamu melihat sesuatu dari sudut pandang yang kadang nggak kepikiran sama aku, dan hal-hal kecil yang bikin kamu jadi Riany yang aku kenal.</p>
+          <p>Aku nggak berharap kamu harus selalu ceria atau selalu baik-baik aja. Kalau lagi capek, sedih, atau dunia lagi terasa berisik, kamu juga boleh istirahat dan cerita ke aku. Aku mungkin belum selalu bisa ada di samping kamu setiap saat, tapi aku mau terus belajar buat ngerti kamu dan jadi tempat yang nyaman buat kamu pulang.</p>
+          <p>Semoga kamu terus tumbuh jadi diri kamu sendiri, bisa nyobain banyak hal yang kamu mau, dan nggak kehilangan hal-hal kecil yang bikin kamu bahagia.</p>
+          <p>Thank you for being you, sayang. Selamat ulang tahun, Riany. I love you, and I'm always cheering for you.</p>
+          <p>Semoga setelah ini kita punya lebih banyak cerita yang bisa kita kenang sambil bilang, "ihh inget ngga waktu itu?" Hehe.</p>
+          <p class="signature">With all my love,<br><strong>Your Razael ♡</strong></p>
+        </div>
+      </article>
+      <p class="end-note">That's all for now. I love you, Riany. ♡</p>
+    </section>
+  </main>
+  <footer>made with lots of love, just for Riany ♡</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
