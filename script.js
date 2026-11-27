@@ -1,10 +1,10 @@
 // MEMORY MATCH — pasangan dibuat dari foto kalian sendiri, tanpa ikon/foto random.
 const photoPairs = [
-  { id: 'memory-01', src: 'assets/photos/memory-01.jpg', alt: 'Foto mirror selfie kalian berdua' },
-  { id: 'memory-03', src: 'assets/photos/memory-03.jpg', alt: 'Selfie kalian berdua' },
-  { id: 'memory-04', src: 'assets/photos/memory-04.jpg', alt: 'Momen cium pipi' },
-  { id: 'memory-05', src: 'assets/photos/memory-05.jpg', alt: 'Foto kalian berdampingan' },
-  { id: 'memory-07', src: 'assets/photos/memory-07.jpg', alt: 'Foto photobooth kalian' }
+  { id: 'memory-01', src: 'memory-01.jpg', alt: 'Foto mirror selfie kalian berdua' },
+  { id: 'memory-03', src: 'memory-03.jpg', alt: 'Selfie kalian berdua' },
+  { id: 'memory-04', src: 'memory-04.jpg', alt: 'Momen cium pipi' },
+  { id: 'memory-05', src: 'memory-05.jpg', alt: 'Foto kalian berdampingan' },
+  { id: 'memory-07', src: 'memory-07.jpg', alt: 'Foto photobooth kalian' }
 ];
 const board = document.getElementById('memoryBoard');
 const pairsFound = document.getElementById('pairsFound');
